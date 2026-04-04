@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__todo__todo_lists",
+      "mcp__todo__todo_get",
+      "Bash(python -c \"from app import app; print\\('OK'\\)\")",
+      "Bash(python -c ':*)"
+    ]
+  }
+}

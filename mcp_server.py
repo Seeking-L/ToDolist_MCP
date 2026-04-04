@@ -5,6 +5,7 @@ the ASGI middleware in app.py sets `current_user_id` before the MCP handler runs
 """
 
 from mcp.server.fastmcp import FastMCP
+from mcp.server.fastmcp.server import TransportSecuritySettings
 from database import SessionLocal
 from models import TodoList, TodoItem
 from auth import current_user_id
@@ -13,6 +14,7 @@ mcp = FastMCP(
     "todo-server",
     json_response=True,
     stateless_http=True,
+    transport_security=TransportSecuritySettings(enable_dns_rebinding_protection=False),
 )
 
 
